@@ -2,7 +2,7 @@
 
 A live team board: everyone sets Available, Busy or Away with a short note, and every open screen updates at once through Server-Sent Events.
 
-**Live app:** Add your Render URL here once deployed (e.g. `https://your-app.onrender.com`)
+**Live app:** https://team-pulse-prxw.onrender.com
 
 **Built for:** Workora Full Stack Development, Task 5 (Team Availability Tracker)
 
