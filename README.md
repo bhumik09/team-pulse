@@ -20,7 +20,7 @@ A live team board: everyone sets Available, Busy or Away with a short note, and 
 
 1. Install Node.js 22 or newer.
 2. In this folder, run `npm install`.
-3. Run `npm run dev` and open http://localhost:3000.
+3. Run `npm run dev`
 4. To put every status back as it was, stop the server and run `npm run reset`.
 
 ## API
